@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Output and log files — keep folders but not contents
+Outputs/*/
+logs/*.log
+
+# Uncomment the line below to exclude all input CSVs from version control:
+Inputs/*.csv
+
+# Keep placeholder files
+!Inputs/.gitkeep
+!Outputs/.gitkeep
+!logs/.gitkeep
+
+# Environment variables / secrets
+.env
+*.env
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
